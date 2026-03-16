@@ -1,0 +1,18 @@
+{
+  "name": "cloudflare-domain-setup",
+  "version": "1.0.0",
+  "description": "CLI tool to automate Cloudflare domain onboarding — adds a zone, creates DNS records, enables SSL, and applies security defaults in one command.",
+  "main": "index.js",
+  "bin": {
+    "cf-setup": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["cloudflare", "dns", "automation", "devops", "cli", "ssl"],
+  "author": "Abhilash Pujari",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
